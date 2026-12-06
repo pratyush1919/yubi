@@ -6,7 +6,7 @@ Institution & Roll Identifier: VIT Bhopal University | 23BAI10226
 
 GitHub Repository Link: https://github.com/pratyush1919/yubi
 
-Target Commit Hash: Provided separately to campus coordinator.
+Target Commit Hash: d8176349883e5f0761022b5a26d4b4e74cee10f4
 
 ## 1. Problem Definition
 
