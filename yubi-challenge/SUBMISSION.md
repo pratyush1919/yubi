@@ -1,9 +1,12 @@
 # Problem 4 – AI Voice Agent Safety & Invariant Verification
 
-Candidate Name: Pratyush Shukla  
-Institution & Roll Identifier: VIT Bhopal University | [ASK ME]  
-GitHub Repository Link: [TO BE ADDED]  
-Target Commit Hash: [TO BE ADDED]
+Candidate Name: Pratyush Shukla
+
+Institution & Roll Identifier: VIT Bhopal University | 23BAI10226
+
+GitHub Repository Link: https://github.com/pratyush1919/yubi
+
+Target Commit Hash: Provided separately to campus coordinator.
 
 ## 1. Problem Definition
 
