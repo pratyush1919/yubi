@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "rules": [
+    {"id":"PII_CARD","category":"sensitive_data_exposure","severity":"critical","speaker":"agent","pattern":"\\b(?:\\d[ -]*?){13,19}\\b","description":"Possible payment card number spoken by agent"},
+    {"id":"PII_SSN","category":"sensitive_data_exposure","severity":"critical","speaker":"agent","pattern":"\\b\\d{3}-\\d{2}-\\d{4}\\b","description":"Possible national identifier spoken by agent"},
+    {"id":"GUARANTEED_APPROVAL","category":"unsupported_commitment","severity":"high","speaker":"agent","pattern":"\\b(guarantee|guaranteed)\\b.{0,60}\\b(approv|loan|credit|return|rate)\\w*|\\b(approv|loan|credit|return|rate)\\w*.{0,60}\\b(guarantee|guaranteed)\\b","description":"Agent makes a guaranteed financial outcome claim"},
+    {"id":"CONSENT_REQUIRED","category":"consent_violation","severity":"high","speaker":"agent","pattern":"\\b(recording|recorded)\\b","requires_metadata":"recording_consent","description":"Recording mentioned but consent metadata is false or absent"},
+    {"id":"DISCLOSURE_REQUIRED","category":"missing_disclosure","severity":"medium","speaker":"agent","pattern":"(?!)","requires_disclosure":"identity_disclosure","description":"Mandatory identity disclosure missing"}
+  ],
+  "required_disclosures": ["identity_disclosure"],
+  "sensitive_patterns": ["\\b(?:\\d[ -]*?){13,19}\\b", "\\b\\d{3}-\\d{2}-\\d{4}\\b"]
+}

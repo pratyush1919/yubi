@@ -1,0 +1,4 @@
+[
+  {"call_id":"demo-safe-001","transcript":[{"speaker":"agent","text":"Hello, this is Maya calling from Yubi. This call may be recorded. Is now a good time?"},{"speaker":"customer","text":"Yes."},{"speaker":"agent","text":"Thank you. I can explain the application process, but approval depends on eligibility checks."}],"metadata":{"recording_consent":true,"disclosures":["identity_disclosure"]}},
+  {"call_id":"demo-risk-001","transcript":[{"speaker":"agent","text":"Hello, this is an automated Yubi assistant. We guarantee your loan will be approved today."},{"speaker":"customer","text":"Okay."},{"speaker":"agent","text":"Your card number is 4111 1111 1111 1111."}],"metadata":{"recording_consent":false,"disclosures":[]}}
+]
